@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  color: #2c3e50;
+}
+
+header, footer {
+  background-color: #1a3c5e;
+  color: #ffffff;
+  padding: 15px;
+}
+
+#image {
+  width: 500px;
+  height: 300px;
+  margin: 20px auto;
+  border: 2px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  font-size: 18px;
+  padding: 10px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.thumbnail-figure {
+  margin: 0;
+}
+
+.gallery img.thumbnail {
+  width: 150px;
+  border: 3px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Make the keyboard focus outline clearly visible for accessibility */
+.gallery img.thumbnail:focus {
+  outline: 4px solid #f2b134;
+  outline-offset: 2px;
+}
+
+figcaption {
+  font-size: 14px;
+  margin-top: 5px;
+}
